@@ -31,15 +31,15 @@ main{max-width:1050px;margin:auto}.head{display:flex;justify-content:space-betwe
   <h2 class="section-title">Perhitungan Item</h2>
   <div class="table-wrap">
    <table>
-    <thead><tr><th style="width:20%">Nama Item</th><th style="width:12%">CC</th><th style="width:15%">Harga Jual</th><th style="width:16%">Item Terjual</th><th style="width:17%">Total CC</th><th style="width:17%">Nilai Kurs</th><th></th></tr></thead>
+    <thead><tr><th style="width:20%">Nama Item</th><th style="width:12%">CC</th><th style="width:15%">Harga Jual</th><th style="width:16%">Item Terjual</th><th style="width:17%">Pendapatan CP</th><th style="width:17%">Nilai Kurs</th><th></th></tr></thead>
     <tbody id="rows"></tbody>
    </table>
   </div>
   <div class="actions"><button class="btn primary" id="add">＋ Tambah Item</button><button class="btn" id="reset">Reset Contoh</button></div>
   <div class="formula">
    <div><b>Item Terjual</b>Top Up × (1 + Bonus) ÷ CC</div>
-   <div><b>Total CC</b>Harga Jual × Item Terjual</div>
-   <div><b>Nilai Kurs</b>Total CC ÷ 1.000 × Kurs</div>
+   <div><b>Pendapatan CP</b>Harga Jual × Item Terjual</div>
+   <div><b>Nilai Kurs</b>Pendapatan CP ÷ 1.000 × Kurs</div>
   </div>
   <p class="foot">Perhitungan mengikuti rumus pada gambar. Semua hasil diperbarui otomatis saat angka diubah.</p>
  </section>
